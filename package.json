@@ -1,0 +1,22 @@
+{
+  "name": "pagelens-ext",
+  "version": "0.2.0",
+  "description": "Chrome MV3 Side Panel extension + authenticated loopback Streamable HTTP MCP bridge",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "bridge": "node bridge/server.mjs",
+    "test": "node --test tests/bridge.test.mjs",
+    "test:e2e": "node tests/extension.e2e.mjs",
+    "test:all": "node --test tests/bridge.test.mjs && node tests/extension.e2e.mjs"
+  },
+  "keywords": ["chrome-extension", "mv3", "mcp", "wcag", "design-tokens"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
